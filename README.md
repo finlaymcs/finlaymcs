@@ -21,7 +21,7 @@ QA & Test Engineer at a fintech company, with a side of Flutter, Next.js and bui
 
 **What I'm working on**
 
-- 🔨 Improving test coverage via manual and AUIT testing at work
+- 🔨 Improving test coverage via manual and AUIT testing at work using AI
 - 🌐 Building a website for a childcare company in Next.js
 
 ---
