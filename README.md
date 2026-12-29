@@ -15,7 +15,7 @@ QA & Test Engineer at a fintech company, with a side of Flutter, Next.js and bui
 
 **Built with AI**
 
-- 📺 **[QuinnTV Player](https://github.com/finlaymcs/quinntv)**: a player for your own IPTV service, on Google TV, Fire TV and Windows. It has a TV guide, films and series, catch-up, recording, and sync between devices. Named after my dog, Quinn. Made with Electron, Kotlin and Media3.
+- 📺 **QuinnTV Player**: a player for your own IPTV service, on Google TV, Fire TV and Windows. It has a TV guide, films and series, catch-up, recording, and sync between devices. Named after my dog, Quinn. Made with Electron, Kotlin and Media3.
 
 ---
 
